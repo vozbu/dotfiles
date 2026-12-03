@@ -39,9 +39,6 @@ local clang_format = ':py3f ' .. clang_format_script .. '<CR>'
 map(map_modes, '<C-K>', clang_format, recursive)
 map('i', '<C-K>', '<C-O>' .. clang_format, recursive)
 
---OpenBrowser
-map({ 'n', 'x', 's' }, 'gx', '<Plug>(openbrowser-smart-search)', recursive)
-
 -- Swagger preview
 map('n', '<Leader>q', '<Plug>GenerateDiagram', { remap = true, unique = true })
 
