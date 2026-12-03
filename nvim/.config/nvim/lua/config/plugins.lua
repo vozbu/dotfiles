@@ -17,7 +17,6 @@ local plugins = {
     'https://github.com/ryanoasis/vim-devicons.git',
 
     'https://github.com/ctrlpvim/ctrlp.vim.git',
-    'https://github.com/editorconfig/editorconfig-vim.git',
     'https://github.com/godlygeek/tabular.git',
     'https://github.com/google/vim-searchindex.git',
     'https://github.com/keaising/im-select.nvim.git',
@@ -55,7 +54,6 @@ vim.pack.add(vim.iter(plugins):totable())
 
 -- Airline
 vim.g.airline_powerline_fonts = 1
-vim.g.EditorConfig_exclude_patterns = { 'fugitive://.*' }
 
 -- Livedown
 vim.g.livedown_browser = 'firefox'
