@@ -3,8 +3,7 @@ if test (uname) = Linux
     set -gx EDITOR /usr/bin/vim
 end
 set -gx VIEWER "bat --paging=always"
-set -gx MANPAGER "env MAN_PN=1 vim -M +MANPAGER -"
-set -gx MANPAGER "vim -c ASMANPAGER -"
+set -gx MANPAGER "nvim +Man!"
 set -gx MANPATH "$HOME/.local/share/man" "$MANPATH"
 set -gx MAKEFLAGS "-j "(nproc)
 set -gx XZ_OPT "-T0 -9"
