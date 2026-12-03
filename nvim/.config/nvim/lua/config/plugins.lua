@@ -18,7 +18,6 @@ local plugins = {
 
     'https://github.com/ctrlpvim/ctrlp.vim.git',
     'https://github.com/godlygeek/tabular.git',
-    'https://github.com/google/vim-searchindex.git',
     'https://github.com/keaising/im-select.nvim.git',
     'https://github.com/lambdalisue/vim-manpager.git',
     'https://github.com/majutsushi/tagbar.git',
