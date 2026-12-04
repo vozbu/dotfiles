@@ -29,14 +29,10 @@ local plugins = {
     'https://github.com/plasticboy/vim-markdown.git',
     'https://github.com/shime/vim-livedown.git',
 
-    -- Syntax
-    'https://github.com/octol/vim-cpp-enhanced-highlight.git',
-    'https://github.com/pboettch/vim-cmake-syntax.git',
-    'https://github.com/uarun/vim-protobuf.git',
-
     -- Languages support
     'https://github.com/fatih/vim-go',
     'https://github.com/vim-jp/vim-go-extra',
+    'https://github.com/nvim-treesitter/nvim-treesitter',
 
     -- OpenAPI (Swagger)
     'https://github.com/xavierchow/vim-swagger-preview.git',

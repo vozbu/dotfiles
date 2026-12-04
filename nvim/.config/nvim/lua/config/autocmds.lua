@@ -92,3 +92,32 @@ autocmd(file_events, {
         --end,
     --})
 --end
+
+local treesitter_filetypes = { 'c', 'cmake', 'cpp', 'proto', 'go' }
+
+local function start_treesitter(buf)
+    local filetype = vim.bo[buf].filetype
+    if vim.treesitter.get_parser(buf) and vim.treesitter.query.get(filetype, 'highlights') then
+        vim.treesitter.start(buf)
+    end
+end
+
+autocmd('FileType', {
+    group = group,
+    pattern = treesitter_filetypes,
+    callback = function(event)
+        start_treesitter(event.buf)
+    end,
+})
+
+require('nvim-treesitter').install(treesitter_filetypes):await(vim.schedule_wrap(function(err)
+    if err then
+        vim.notify(tostring(err), vim.log.levels.ERROR)
+    end
+    for _, buf in ipairs(vim.api.nvim_list_bufs()) do
+        if vim.api.nvim_buf_is_loaded(buf) and vim.list_contains(treesitter_filetypes, vim.bo[buf].filetype) then
+            start_treesitter(buf)
+        end
+    end
+end))
+
