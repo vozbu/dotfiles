@@ -20,6 +20,9 @@ opt.list = true                                     -- включить отоб
 opt.listchars = 'tab:>.,trail:.'                    -- отображать табы и пробелы в конце строки
 opt.switchbuf:append({ 'usetab', 'newtab' })        -- quickfix открывает новую вкладку или испольует существующую, если там нужный буфер
 opt.diffopt:append('vertical')                      -- располагать окна для диффа слева и справа
+opt.scrolloff = 5                                   -- оставлять строки сверху и снизу при вертикальной прокрутке экрана
+opt.sidescrolloff = 5                               -- оставлять столбцы слева и справа при горизонтальной прокрутеке экрана
+opt.display:append('truncate')                      -- @@@ в начале последней экранной строки
 
 -- for markdown syntax
 opt.conceallevel = 2

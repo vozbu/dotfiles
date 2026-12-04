@@ -24,7 +24,6 @@ local plugins = {
     'https://github.com/preservim/nerdtree.git',
     'https://github.com/rking/ag.vim.git',
     'https://github.com/tpope/vim-dispatch.git',
-    'https://github.com/tpope/vim-sensible.git',
     'https://github.com/vim-airline/vim-airline.git',
     'https://github.com/vim-scripts/mru.vim.git',
 
