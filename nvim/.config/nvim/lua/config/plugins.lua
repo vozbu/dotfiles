@@ -1,7 +1,5 @@
 local is_mac = vim.fn.has('mac') == 1
 
-vim.opt.runtimepath:prepend(vim.fn.expand('~/.vim'))
-
 local plugins = {
     -- Standard plugins
     'https://github.com/vim-scripts/occur.vim.git',
