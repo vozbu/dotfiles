@@ -16,16 +16,14 @@ local plugins = {
     'https://github.com/tpope/vim-fugitive.git',
     'https://github.com/ryanoasis/vim-devicons.git',
 
-    'https://github.com/ctrlpvim/ctrlp.vim.git',
     'https://github.com/godlygeek/tabular.git',
+    'https://github.com/ibhagwan/fzf-lua',
     'https://github.com/keaising/im-select.nvim.git',
     'https://github.com/majutsushi/tagbar.git',
     'https://github.com/preservim/nerdcommenter.git',
     'https://github.com/preservim/nerdtree.git',
-    'https://github.com/rking/ag.vim.git',
     'https://github.com/tpope/vim-dispatch.git',
     'https://github.com/vim-airline/vim-airline.git',
-    'https://github.com/vim-scripts/mru.vim.git',
 
     -- Markdown
     'https://github.com/mzlogin/vim-markdown-toc.git',
@@ -55,9 +53,6 @@ vim.g.airline_powerline_fonts = 1
 vim.g.livedown_browser = 'firefox'
 
 vim.g.wordmotion_prefix = ','
-
--- The silver searcher
-vim.g.ag_prg = 'rg --vimgrep --smart-case'
 
 -- настройки форматирования go
 vim.g.go_highlight_types = 1

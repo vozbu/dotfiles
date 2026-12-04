@@ -10,6 +10,23 @@ local visual_modes = { 'x', 's' }
 -- Отменить подсветку последнего поиска
 map('n', ',/', ':nohlsearch<CR>', { remap = true, silent = true })
 
+-- fzf-lua
+local fzf = require('fzf-lua')
+
+map('n', '<Leader>ff', function()
+    local cwd = vim.fn.getcwd()
+    local file = vim.api.nvim_buf_get_name(0)
+    if vim.bo.buftype == '' and file ~= '' then
+        local dir = vim.fs.dirname(file)
+        cwd = vim.fs.root(dir, { '.git', '.hg', '.svn', '.bzr', '_darcs' })
+            or (vim.fs.relpath(cwd, dir) and cwd or dir)
+    end
+    fzf.files({ cwd = cwd })
+end, { desc = 'Find files' })
+map('n', '<Leader>fg', fzf.live_grep, { desc = 'Search text with ripgrep' })
+map('n', '<Leader>fr', fzf.oldfiles, { desc = 'Find recent files' })
+map('n', '<Leader>fb', fzf.buffers, { desc = 'Find open buffers' })
+
 -- Disable Arrow keys in Escape mode
 for _, key in ipairs({ '<Up>', '<Down>', '<Left>', '<Right>' }) do
     map(map_modes, key, '<Nop>', recursive)
