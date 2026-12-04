@@ -47,6 +47,8 @@ require('aerial').setup({
 
 -- Airline
 vim.g.airline_powerline_fonts = 1
+vim.g['airline#extensions#tabline#enabled'] = 1
+vim.g['airline#extensions#tabline#show_buffers'] = 1
 
 -- Livedown
 vim.g.livedown_browser = 'firefox'
