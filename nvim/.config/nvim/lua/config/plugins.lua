@@ -53,16 +53,6 @@ vim.g.livedown_browser = 'firefox'
 
 vim.g.wordmotion_prefix = ','
 
--- настройки форматирования go
-vim.g.go_highlight_types = 1
-vim.g.go_highlight_fields = 1
-vim.g.go_highlight_functions = 1
-vim.g.go_highlight_function_calls = 1
-vim.g.go_highlight_operators = 1
-vim.g.go_highlight_extra_types = 1
-vim.g.go_highlight_build_constraints = 1
-vim.g.go_highlight_generate_tags = 1
-
 if is_mac then
     require('im_select').setup({ default_im_select = 'com.apple.keylayout.US' })
 end
