@@ -5,8 +5,7 @@ vim.opt.runtimepath:prepend(vim.fn.expand('~/.vim'))
 local plugins = {
     -- Standard plugins
     'https://github.com/vim-scripts/occur.vim.git',
-    'https://github.com/vim-scripts/repeat.vim.git',
-    'https://github.com/vim-scripts/surround.vim.git',
+    'https://github.com/kylechui/nvim-surround',
 
     -- Move by camelCase and snake_case words
     'https://github.com/chaoren/vim-wordmotion.git',
