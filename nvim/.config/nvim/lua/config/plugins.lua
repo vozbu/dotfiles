@@ -19,9 +19,9 @@ local plugins = {
     'https://github.com/godlygeek/tabular.git',
     'https://github.com/ibhagwan/fzf-lua',
     'https://github.com/keaising/im-select.nvim.git',
-    'https://github.com/majutsushi/tagbar.git',
     'https://github.com/preservim/nerdcommenter.git',
     'https://github.com/preservim/nerdtree.git',
+    'https://github.com/stevearc/aerial.nvim',
     'https://github.com/tpope/vim-dispatch.git',
     'https://github.com/vim-airline/vim-airline.git',
 
@@ -45,6 +45,10 @@ local plugins = {
 }
 
 vim.pack.add(vim.iter(plugins):totable())
+
+require('aerial').setup({
+    layout = { default_direction = 'right', placement = 'edge' },
+})
 
 -- Airline
 vim.g.airline_powerline_fonts = 1

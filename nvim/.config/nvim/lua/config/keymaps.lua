@@ -45,7 +45,8 @@ end
 -- ctags
 map(map_modes, [[<C-\>]], [[:tab split<CR>:exec("tag ".expand("<cword>"))<CR>]], recursive)
 map(map_modes, '<A-]>', [[:vsp <CR>:exec("tag ".expand("<cword>"))<CR>]], recursive)
-map('n', '<F9>', ':TagbarToggle<CR>', recursive)
+
+map('n', '<F9>', '<Cmd>AerialToggle!<CR>', { desc = 'Toggle symbol outline' })
 map('n', '<F10>', ':NERDTreeFind<CR>', recursive)
 
 -- Clang Format
